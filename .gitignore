@@ -1,0 +1,12 @@
+# Credenciales y configuración
+.env
+*.json
+
+# Python
+__pycache__/
+venv/
+.venv/
+*.pyc
+
+# Otros
+.DS_Store
